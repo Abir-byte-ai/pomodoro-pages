@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Delete your account – Pomodoro</title>
+<meta name="description" content="How to delete your Pomodoro account and what happens to your data.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%85%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f4f6fb; --card: #ffffff; --text: #1a202c; --muted: #4a5568;
+    --link: #3b4bb8; --border: #d5dbe6; --note: #eef1fb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #1a202c; --card: #242c3b; --text: #f3f4f6; --muted: #b7c0d0; --link: #98a8f8; --border: #3a4558; --note: #2b3447; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  a { color: var(--link); text-underline-offset: 2px; }
+  a:focus-visible { outline: 3px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 56px; }
+  header.top { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+  header.top .logo { font-size: 32px; line-height: 1; }
+  header.top .brand { font-weight: 700; font-size: 18px; }
+  h1 { font-size: 28px; line-height: 1.25; margin: 16px 0 4px; }
+  h2 { font-size: 20px; line-height: 1.3; margin: 0 0 8px; }
+  .meta { color: var(--muted); margin: 0 0 20px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 18px 14px; margin: 0 0 16px; }
+  .summary { background: var(--note); }
+  p { margin: 0 0 12px; }
+  ul, ol { margin: 0 0 12px; padding-left: 22px; }
+  li { margin: 6px 0; }
+  .table-wrap { overflow-x: auto; margin: 0 0 12px; }
+  table { border-collapse: collapse; width: 100%; font-size: 15px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; }
+  kbd { font: inherit; font-weight: 600; }
+  footer { color: var(--muted); font-size: 14px; margin-top: 24px; }
+  .skip { position: absolute; left: -9999px; }
+  .skip:focus { left: 16px; top: 8px; background: var(--card); padding: 8px 12px; border-radius: 8px; z-index: 10; }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the instructions</a>
+<div class="wrap">
+  <header class="top">
+    <span class="logo" aria-hidden="true">🍅</span>
+    <span class="brand">Pomodoro</span>
+  </header>
+
+  <main id="main">
+    <h1>Delete your account and data</h1>
+    <p class="meta">For the app “Pomodoro” by Abir · Last updated: 1 December 2026</p>
+
+    <section class="card summary" aria-labelledby="summary">
+      <h2 id="summary">In short</h2>
+      <p>You can delete your account yourself inside the app, in under a minute. Deleting it <strong>permanently</strong> removes your account, tasks and focus history, and this cannot be undone. If you can no longer open the app, you can ask us to delete it by email instead (see Option 2).</p>
+    </section>
+
+    <section class="card" id="in-app" aria-labelledby="h-app">
+      <h2 id="h-app">Option 1: Delete it in the app (fastest)</h2>
+      <ol>
+        <li>Open <strong>Pomodoro</strong> and log in.</li>
+        <li>Tap <strong>More</strong> in the bottom bar.</li>
+        <li>Scroll down and tap <strong>Delete account</strong>.</li>
+        <li>Read the warning and tap <strong>Delete account</strong> again to confirm.</li>
+      </ol>
+      <p>You are logged out straight away. Your data is deleted from our database at that moment.</p>
+    </section>
+
+    <section class="card" id="by-email" aria-labelledby="h-email">
+      <h2 id="h-email">Option 2: Ask us by email</h2>
+      <p>Use this if you uninstalled the app, lost your phone, or cannot log in.</p>
+      <ol>
+        <li>Send an email to <a href="mailto:faheemabir@gmail.com?subject=Delete%20my%20account">faheemabir@gmail.com</a> with the subject <strong>Delete my account</strong>.</li>
+        <li>Send it <strong>from the email address you registered with</strong>, so we can confirm the account is yours. If that is not possible, tell us the registered address and we may ask you a question that only the account owner can answer.</li>
+        <li>We will confirm by reply once the deletion is done, within 30 days (usually much sooner).</li>
+      </ol>
+      <p>If you only want some data removed (for example your focus history) but want to keep your account, email us and say which data. Individual tasks can also be deleted inside the app.</p>
+    </section>
+
+    <section class="card" id="what" aria-labelledby="h-what">
+      <h2 id="h-what">What is deleted, and what is kept</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th scope="col">Data</th><th scope="col">What happens</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Account (email, login, password hash)</th><td>Permanently deleted.</td></tr>
+            <tr><th scope="row">Profile (display name, avatar colour)</th><td>Permanently deleted.</td></tr>
+            <tr><th scope="row">All your tasks</th><td>Permanently deleted.</td></tr>
+            <tr><th scope="row">All your focus sessions and history</th><td>Permanently deleted.</td></tr>
+            <tr><th scope="row">Running-timer state</th><td>Permanently deleted.</td></tr>
+            <tr><th scope="row">Backups and technical logs held by our hosting and email providers</th><td>Not under our control. They are removed or overwritten on those providers’ normal schedules (for example, a record that a confirmation email was sent).</td></tr>
+            <tr><th scope="row">Settings stored on your phone (timer lengths, daily goals, light/dark choice)</th><td>Stay on your phone until you uninstall the app or clear its storage (Settings → Apps → Pomodoro → Storage → Clear data).</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>We keep no copy of your tasks or sessions after deletion, and we cannot restore a deleted account. If you want to use the app again later, you will need to sign up again.</p>
+    </section>
+
+    <section class="card" id="more" aria-labelledby="h-more">
+      <h2 id="h-more">More information</h2>
+      <p>See our <a href="privacy-policy.html">Privacy Policy</a> for everything we collect and why. Questions: <a href="mailto:faheemabir@gmail.com">faheemabir@gmail.com</a>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a href="privacy-policy.html">Privacy policy</a> · <a href="index.html">Home</a>
+  </footer>
+</div>
+</body>
+</html>
